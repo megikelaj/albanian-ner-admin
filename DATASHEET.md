@@ -39,7 +39,7 @@ Following the questions of *Datasheets for Datasets* (Gebru et al., Communicatio
 
 **Splits.** This release contains **only a test split**. There are no gold training or validation splits: the 21,988 sentences of the training side are not annotated. Systems should be trained on other data (for example WikiANN-sq or AlbNER) and tested here.
 
-**Errors and noise.** The data was annotated by one person. Self-agreement on a separate sample of 143 sentences, annotated twice four days apart, was 0.663 exact span F1 (PER 1.000, LOC 0.786, ORG 0.673, MISC 0.267; word-level Cohen's kappa 0.777). Most disagreements were early decisions made before the guidelines were finalised, and the test set was annotated after that point and checked twice with an automatic consistency script. Still, the labels are not perfect, especially for MISC and for long ORG names. One known error (the acronym IQBSUVP, labelled MISC instead of ORG in 4 sentences) was corrected after the first evaluation.
+**Errors and noise.** The data was annotated by one person. Self-agreement on a separate sample of 143 sentences, annotated twice four days apart, was 0.663 exact span F1 (PER 1.000, LOC 0.786, ORG 0.673, MISC 0.267; word-level Cohen's kappa 0.777). Most disagreements were early decisions made before the guidelines were finalised, and the test set was annotated after that point and checked twice with an automatic consistency script. Still, the labels are not perfect, especially for MISC and for long ORG names. One known error (the acronym IQBSUVP, labelled MISC instead of ORG in 4 sentences) was corrected after the first evaluation. A second annotator later labelled a stratified sample of 100 test sentences with the final guidelines: exact span F1 against the gold labels was 0.756 (PER+ORG+LOC 0.812, MISC 0.333) and word-level kappa 0.853. That comparison pointed to about eight possible gold errors, listed under Known issues in the README. They were not corrected in this version, so that it stays the same as the version all models were scored on.
 
 **Confidential or sensitive data.** The text comes from documents that public institutions publish themselves. The people named are almost all public officials acting in their public role (members of parliament, ministers, heads of agencies). Files with named lists of private individuals (for example beneficiaries of subsidies) were identified during collection and excluded completely.
 
@@ -83,4 +83,4 @@ Following the questions of *Datasheets for Datasets* (Gebru et al., Communicatio
 
 ## Citation
 
-Kelaj, M. (2026). *Named Entity Recognition for Albanian Administrative and Parliamentary Text: A Gold-Standard Test Set and an Evaluation of Multilingual Encoders and Open Language Models.* MSc thesis, University of New York Tirana.
+Kelaj, M. (2026). *Named Entity Recognition for Albanian: Modeling Albania-Specific Entities in a Low-Resource Setting.* MSc thesis, University of New York Tirana.
