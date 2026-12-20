@@ -1,0 +1,15 @@
+Sentences compared: 100 | gold entities: 135 | annotated entities: 119
+
+Measure                                           F1      P      R
+Exact span F1, all types                       0.756  0.807  0.711
+   PER (gold 20, annotated 20)                 1.000  1.000  1.000
+   ORG (gold 60, annotated 64)                 0.774  0.750  0.800
+   LOC (gold 32, annotated 28)                 0.767  0.821  0.719
+   MISC (gold 23, annotated 7)                 0.333  0.714  0.217
+Exact span F1, PER+ORG+LOC                     0.812  0.812  0.812
+Boundary-only F1 (type ignored)                0.787  0.840  0.741
+Overlap F1 (same type, spans overlap)          0.851  0.899  0.807
+Cohen kappa (word-level BIO)                   0.853
+
+(P = share of the annotator's spans found in gold; R = share of gold spans the annotator found.)
+

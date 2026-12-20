@@ -1,0 +1,25 @@
+train,model,test,types,subset,micro_F1,macro_F1,P,R,F1_PER,F1_ORG,F1_LOC,F1_MISC
+albner,Glot500 base,albner_test,PER+ORG+LOC+MISC,all,0.506 ± 0.069,0.449 ± 0.091,0.458 ± 0.063,0.565 ± 0.079,0.735 ± 0.147,0.161 ± 0.222,0.651 ± 0.079,0.25 ± 0.073
+albner,Glot500 base,gold,PER+ORG+LOC,all (3 types),0.323 ± 0.159,0.398 ± 0.141,0.276 ± 0.139,0.389 ± 0.185,0.558 ± 0.164,0.19 ± 0.225,0.445 ± 0.169,nan ± 0.0
+albner,Glot500 base,gold,PER+ORG+LOC+MISC,all,0.242 ± 0.12,0.308 ± 0.109,0.178 ± 0.09,0.379 ± 0.179,0.558 ± 0.164,0.19 ± 0.225,0.445 ± 0.169,0.04 ± 0.017
+albner,Glot500 base,wikiann_test,PER+ORG+LOC,all,0.409 ± 0.121,0.39 ± 0.114,0.365 ± 0.108,0.467 ± 0.138,0.574 ± 0.231,0.116 ± 0.144,0.481 ± 0.033,nan ± 0.0
+albner,XLM-R base,albner_test,PER+ORG+LOC+MISC,all,0.797 ± 0.015,0.779 ± 0.016,0.786 ± 0.023,0.808 ± 0.007,0.913 ± 0.012,0.673 ± 0.025,0.871 ± 0.019,0.66 ± 0.016
+albner,XLM-R base,gold,PER+ORG+LOC,all (3 types),0.639 ± 0.03,0.734 ± 0.015,0.56 ± 0.043,0.747 ± 0.018,0.931 ± 0.011,0.548 ± 0.041,0.723 ± 0.014,nan ± 0.0
+albner,XLM-R base,gold,PER+ORG+LOC+MISC,all,0.547 ± 0.039,0.573 ± 0.027,0.444 ± 0.045,0.713 ± 0.02,0.931 ± 0.011,0.548 ± 0.041,0.723 ± 0.014,0.092 ± 0.066
+albner,XLM-R base,wikiann_test,PER+ORG+LOC,all,0.591 ± 0.04,0.574 ± 0.038,0.618 ± 0.023,0.568 ± 0.057,0.842 ± 0.024,0.37 ± 0.029,0.511 ± 0.082,nan ± 0.0
+albner,mDeBERTa-v3 base,albner_test,PER+ORG+LOC+MISC,all,0.794 ± 0.017,0.775 ± 0.02,0.777 ± 0.014,0.812 ± 0.022,0.914 ± 0.004,0.654 ± 0.045,0.889 ± 0.013,0.643 ± 0.026
+albner,mDeBERTa-v3 base,gold,PER+ORG+LOC,all (3 types),0.616 ± 0.051,0.708 ± 0.026,0.547 ± 0.062,0.708 ± 0.035,0.908 ± 0.023,0.524 ± 0.067,0.692 ± 0.012,nan ± 0.0
+albner,mDeBERTa-v3 base,gold,PER+ORG+LOC+MISC,all,0.529 ± 0.034,0.557 ± 0.025,0.433 ± 0.029,0.681 ± 0.04,0.908 ± 0.023,0.524 ± 0.067,0.692 ± 0.012,0.105 ± 0.028
+albner,mDeBERTa-v3 base,wikiann_test,PER+ORG+LOC,all,0.537 ± 0.046,0.511 ± 0.05,0.568 ± 0.03,0.511 ± 0.065,0.765 ± 0.008,0.364 ± 0.005,0.405 ± 0.139,nan ± 0.0
+wikiann,Glot500 base,albner_test,PER+ORG+LOC,all,0.652 ± 0.019,0.607 ± 0.018,0.614 ± 0.022,0.694 ± 0.018,0.75 ± 0.015,0.339 ± 0.029,0.733 ± 0.015,nan ± 0.0
+wikiann,Glot500 base,gold,PER+ORG+LOC,all,0.576 ± 0.011,0.675 ± 0.026,0.484 ± 0.009,0.711 ± 0.027,0.825 ± 0.085,0.478 ± 0.009,0.722 ± 0.05,nan ± 0.0
+wikiann,Glot500 base,gold,PER+ORG+LOC,all (MISC spans ignored),0.59 ± 0.011,0.681 ± 0.026,0.505 ± 0.009,0.711 ± 0.027,0.825 ± 0.085,0.496 ± 0.009,0.722 ± 0.05,nan ± 0.0
+wikiann,Glot500 base,wikiann_test,PER+ORG+LOC,all,0.917 ± 0.004,0.918 ± 0.004,0.91 ± 0.004,0.924 ± 0.004,0.935 ± 0.009,0.888 ± 0.003,0.93 ± 0.002,nan ± 0.0
+wikiann,XLM-R base,albner_test,PER+ORG+LOC,all,0.687 ± 0.004,0.63 ± 0.007,0.675 ± 0.008,0.699 ± 0.004,0.766 ± 0.012,0.347 ± 0.008,0.777 ± 0.008,nan ± 0.0
+wikiann,XLM-R base,gold,PER+ORG+LOC,all,0.594 ± 0.012,0.696 ± 0.018,0.513 ± 0.02,0.706 ± 0.024,0.826 ± 0.011,0.487 ± 0.01,0.775 ± 0.05,nan ± 0.0
+wikiann,XLM-R base,gold,PER+ORG+LOC,all (MISC spans ignored),0.606 ± 0.013,0.701 ± 0.018,0.532 ± 0.023,0.706 ± 0.024,0.826 ± 0.011,0.502 ± 0.013,0.775 ± 0.05,nan ± 0.0
+wikiann,XLM-R base,wikiann_test,PER+ORG+LOC,all,0.931 ± 0.007,0.931 ± 0.006,0.928 ± 0.007,0.933 ± 0.007,0.959 ± 0.003,0.897 ± 0.011,0.938 ± 0.005,nan ± 0.0
+wikiann,mDeBERTa-v3 base,albner_test,PER+ORG+LOC,all,0.656 ± 0.022,0.621 ± 0.012,0.607 ± 0.017,0.713 ± 0.03,0.826 ± 0.012,0.266 ± 0.008,0.772 ± 0.018,nan ± 0.0
+wikiann,mDeBERTa-v3 base,gold,PER+ORG+LOC,all,0.6 ± 0.019,0.698 ± 0.015,0.51 ± 0.011,0.73 ± 0.033,0.876 ± 0.044,0.507 ± 0.028,0.712 ± 0.006,nan ± 0.0
+wikiann,mDeBERTa-v3 base,gold,PER+ORG+LOC,all (MISC spans ignored),0.614 ± 0.017,0.705 ± 0.015,0.531 ± 0.008,0.73 ± 0.033,0.876 ± 0.044,0.525 ± 0.027,0.713 ± 0.008,nan ± 0.0
+wikiann,mDeBERTa-v3 base,wikiann_test,PER+ORG+LOC,all,0.933 ± 0.001,0.934 ± 0.001,0.931 ± 0.001,0.936 ± 0.003,0.947 ± 0.008,0.91 ± 0.003,0.946 ± 0.005,nan ± 0.0
