@@ -153,6 +153,7 @@ Every new rule or change goes here, newest first, so the final guidelines can sh
 
 | Date | Case | Example | Decision | Section |
 |---|---|---|---|---|
+| 2026-12-19 | Second annotator (100 test sentences) | 8 possible gold errors, e.g. 62f1c652-0012-01 (country and bank in one LOC span), 2bc0a184-0026-02 (three sectors in one span) | Not corrected in version 1 of the test set; to be fixed in the next version (see Known issues in the README) | 5, 7 |
 | 2026-11-24 | Self-agreement review (round 1 vs round 2) | Kushtetutës as MISC/ORG, Shërbimin Informativ Kombëtar, KLSH, MZSH, BE, staff-table titles, committee names cut at a comma | Seven hard cases added; empty sentences are submitted, not skipped | 1, 5 |
 | 2026-11-23 | Gold correction after the first evaluation | IQBSUVP in 4 test sentences | MISC -> ORG; all saved predictions re-scored, no score changed by more than 0.5 points | 4, 5 |
 | 2026-11-20 | Test-set consistency check | 99 flagged cases, then 55 (overlaps, merged institutions) | Each case fixed by the rules; overlapping spans removed, merged institutions split; 2 lines marked SKIP | 3, 6 |
